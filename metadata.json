@@ -1,0 +1,8 @@
+{
+  "name": "DMP AI Registry: Neural Portal",
+  "description": "A high-performance neural processing interface for exploring and managing DMP AI's advanced application ecosystem including Aether OS and Quantum Ledger.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
